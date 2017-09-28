@@ -9,6 +9,13 @@ Welcome to the DOTWEB2.0 wiki!
 
 
 
+DOTWEB2.0 -A Modules
+====================
+
+DOTWEB2.0 -A modules are from DOTWEB2.0Part1 to DOTWEB2.0Part16
+
+invented by wilmix jemin j @ 2017
+
 
 SYNTAX A of  DOTWEB2.0
 =====================
